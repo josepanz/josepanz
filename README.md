@@ -64,6 +64,8 @@ flowchart LR
     C --> D["<b>2021</b><br/>Backend semi senior<br/>I.T. Alianza, para BEPSA"]
     D --> E["<b>2022</b><br/>Backend senior<br/>BEPSA"]
     E --> F["<b>2024</b><br/>Tech Lead<br/>BEPSA"]
+    F ~~~ Z["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    %% Z deja libre el lugar de los botones de zoom de GitHub
 
     classDef azul fill:#c3ddec,stroke:#1a5371,color:#17303d
     classDef verde fill:#c3e1cf,stroke:#235843,color:#17303d
@@ -73,6 +75,7 @@ flowchart LR
     class C,D verde
     class E amarillo
     class F naranja
+    style Z fill:transparent,stroke:transparent
 ```
 
 ## 🛠️ Con qué trabajo
