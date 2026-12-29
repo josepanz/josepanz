@@ -17,7 +17,7 @@ Soy **Tech Lead en BEPSA** 🇵🇾. Dirijo equipos y diseño sistemas que proce
 | --- | --- | --- |
 | 🛡️ **[Guardian](https://github.com/josepanz/guardian)** | Toolkit de seguridad: servidor OAuth 2.1 y OIDC, MFA, passkeys, captcha propio y firma de solicitudes | TypeScript, NestJS, Java |
 | 🧩 **[Konnectere](https://github.com/konnectere)** | Plataforma de micro frontends para sistemas internos, en 11 repositorios con su propia organización | React, NestJS, Redis, Kubernetes |
-| 🔧 **TekoApp** ([API](https://github.com/josepanz/TekoApp-Backend), [web](https://github.com/josepanz/TekoApp-Frontend-Web), [móvil](https://github.com/josepanz/TekoApp-Frontend-Mobile)) | Servicios de oficio cerca tuyo y en tiempo real | NestJS, Next.js, Flutter |
+| 🔧 **[TekoApp](https://github.com/tekoapp)** ([API](https://github.com/josepanz/TekoApp-Backend), [web](https://github.com/josepanz/TekoApp-Frontend-Web), [móvil](https://github.com/josepanz/TekoApp-Frontend-Mobile)) | Servicios de oficio cerca tuyo y en tiempo real | NestJS, Next.js, Flutter |
 | 🌊 **[Pronostica Ysyry](https://github.com/josepanz/pronostica-ysyry-py)** | Observatorio abierto del agua en Paraguay ([ver sitio](https://josepanz.github.io/pronostica-ysyry-py/)) | TypeScript, MapLibre, Python |
 | ✋ **[Jarvis Gesture HUD](https://github.com/josepanz/jarvis-gesture-hud)** | La computadora, controlada con las manos y una cámara web | Python |
 | 🔐 **[HSM Thales Client](https://github.com/josepanz/hsm-thales-client)** | Criptografía de pagos, explicada con código | Java, Spring Boot |
@@ -53,6 +53,7 @@ flowchart LR
 
 ```bash
 npm install @josepanz/guardian-core
+npm install @konnectere/konnectere-ui
 ```
 
 ## 🧭 Trayectoria
