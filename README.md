@@ -33,9 +33,9 @@ flowchart LR
         W --> B["Un backend por dominio"]
         P["Contratos y sistema de diseño"] -.-> W
     end
-    T["🔧 TekoApp<br/>API, web y móvil"]
+    T["🔧 TekoApp<br/>API, web, móvil y backoffice"]
     G -- "inicio de sesión OIDC" --> K
-    G -- "acceso del equipo interno" --> T
+    G -- "acceso de colaboradores" --> T
 
     classDef azul fill:#c3ddec,stroke:#1a5371,color:#17303d
     classDef verde fill:#c3e1cf,stroke:#235843,color:#17303d
