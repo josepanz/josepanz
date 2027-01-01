@@ -22,6 +22,7 @@ Soy **Tech Lead en BEPSA** 🇵🇾. Dirijo equipos y diseño sistemas que proce
 | 🌊 **[Pronostica Ysyry](https://github.com/josepanz/pronostica-ysyry-py)** | Observatorio abierto del agua en Paraguay ([ver sitio](https://josepanz.github.io/pronostica-ysyry-py/)) | TypeScript, MapLibre, Python |
 | ✋ **[Jarvis Gesture HUD](https://github.com/josepanz/jarvis-gesture-hud)** | La computadora, controlada con las manos y una cámara web | Python |
 | 🔐 **[HSM Thales Client](https://github.com/josepanz/hsm-thales-client)** | Criptografía de pagos, explicada con código | Java, Spring Boot |
+| 🥔 **[HD Pest Detection](https://github.com/josepanz/hd-image-pest-detection-cnn-and-rf)** | Mi tesis: detección de plagas en cultivos de papa con imágenes de dron, comparando redes neuronales y Random Forest | Python, TensorFlow, scikit-learn |
 
 ## 🗺️ Cómo se conectan
 
